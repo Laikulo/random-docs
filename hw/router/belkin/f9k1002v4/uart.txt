@@ -1,0 +1,19 @@
+4 pin on board
+
+TOP OF BOARD
+
++3v3
+TX
+RX
+GND
+
+BOTTOM OF BOARD
+
+115200 8n1
+
+Under normal operation:
+Ctrl-0 to enable debug menu
+
+During boot:
+
+Spam space to halt

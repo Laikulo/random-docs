@@ -1,0 +1,2233 @@
+Script started on 2026-12-29 19:54:01-05:00 [COMMAND="tio -b 115200 /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0" TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="236" LINES="49"]
+[1m[19:54:01.571] tio 3.9[0m
+[1m[19:54:01.571] Press ctrl-t q to quit[0m
+[1m[19:54:01.582] Connected to /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0[0m
+time:  0 d  0: 9:36 , Buf[1].count= 404
+time:  0 d  0: 9:44 , Buf[1].count= 404
+Running Console Debug... !!!
+
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: time:  0 d  0: 9:52 , Buf[1].count= 404
+
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: [dhcp_clt] WAN could not find DHCP daemon to get information
+
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: ** 08 WAN Status Changed Event:08 01 ff
+[period_task(449)]:WAN port doesn't have phy link.
+time:  0 d  0:10: 0 , Buf[1].count= 402
+
+
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+Console Debug Terminated...
+
+
+====== console mode ======
+  shift-0: enable debug
+  ENTER  : show this help
+==========================
+Reset button held 0
+
+
+====== console mode ======
+  shift-0: enable debug
+  ENTER  : show this help
+==========================
+time:  0 d  0:10: 8 , Buf[1].count= 404
+time:  0 d  0:10:16 , Buf[1].count= 404
+Running Console Debug... !!!
+
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: time:  0 d  0:10:24 , Buf[1].count= 404
+[dhcp_clt] WAN could not find DHCP daemon to get information
+
+
+
+
+========== GPIO ===========
+ (a)   enable all led
+ (A)   disable all led
+ (b)   enable Big Green led
+ (B)   disable Big Green led
+ (c)   enable Big Amber led
+ (C)   disable Big Amber led
+ (d)   enable Small Green led
+ (D)   disable Small Green led
+ (e)   enable Small Amber led
+ (E)   disable Small Amber led
+ (1)   enable ECO mode
+ (2)   disable ECO mode
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|GPIO]: ** 08 WAN Status Changed Event:08 01 ff
+[period_task(449)]:WAN port doesn't have phy link.
+
+enable all led
+time:  0 d  0:10:32 , Buf[1].count= 404
+
+disable all led
+
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+
+========== gConfig ==========
+ (1)   
+ (2)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|gConfig]: time:  0 d  0:10:40 , Buf[1].count= 404
+
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+
+========= gSetting ==========
+ (1)   
+ (2)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|gSetting]: 
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+
+======== DHCP Client ========
+ (0)   Release IP
+ (1)   Renew IP
+ (2)   Update IP
+ (d)   Disable DHCP Client(gConfig)
+ (e)   Enable DHCP Client(gConfig)
+ (f)   Disable DHCP Client(gSetting)
+ (g)   Enable DHCP Client(gSetting)
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|DHCP_CLT]: time:  0 d  0:10:48 , Buf[1].count= 404
+
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: [dhcp_clt] WAN could not find DHCP daemon to get information
+
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: time:  0 d  0:10:56 , Buf[1].count= 404
+
+
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: 
+** 08 WAN Status Changed Event:08 01 ff
+[period_task(449)]:WAN port doesn't have phy link.
+
+
+
+========== Ethernet =========
+ (0)   Page0 Status
+ (1)   Page1 Status
+ (2)   Page2 Status
+ (3)   Page3 Status
+ (4)   
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|ETHERNET]: time:  0 d  0:11: 4 , Buf[1].count= 404
+
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+
+=========== PPPoE ===========
+ (0)   Disconnect
+ (1)   Connect
+ (d)   Disable PPPoE
+ (e)   Enable PPPoE
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|PPPoE]: 
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: time:  0 d  0:11:12 , Buf[1].count= 404
+
+
+
+
+========== System ===========
+ (0)   Write Config to Flash
+ (1)   Show gConfig
+ (2)   Show gSetting
+ (3)   Show Routing Table
+ (4)   Show ARP Table
+ (5)   Show DNS Table
+ (7)   Write Flash Test
+ (a)   Show pcb Table
+ (b)   Show socket Table
+ (c)   Show Bridge Info
+ (d)   Show mcforward Info
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|System]: 
+
+
+
+========== System ===========
+ (0)   Write Config to Flash
+ (1)   Show gConfig
+ (2)   Show gSetting
+ (3)   Show Routing Table
+ (4)   Show ARP Table
+ (5)   Show DNS Table
+ (7)   Write Flash Test
+ (a)   Show pcb Table
+ (b)   Show socket Table
+ (c)   Show Bridge Info
+ (d)   Show mcforward Info
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|System]: time:  0 d  0:11:20 , Buf[1].count= 404
+
+
+
+========== System ===========
+ (0)   Write Config to Flash
+ (1)   Show gConfig
+ (2)   Show gSetting
+ (3)   Show Routing Table
+ (4)   Show ARP Table
+ (5)   Show DNS Table
+ (7)   Write Flash Test
+ (a)   Show pcb Table
+ (b)   Show socket Table
+ (c)   Show Bridge Info
+ (d)   Show mcforward Info
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|System]: [dhcp_clt] WAN could not find DHCP daemon to get information
+
+
+
+========== System ===========
+ (0)   Write Config to Flash
+ (1)   Show gConfig
+ (2)   Show gSetting
+ (3)   Show Routing Table
+ (4)   Show ARP Table
+ (5)   Show DNS Table
+ (7)   Write Flash Test
+ (a)   Show pcb Table
+ (b)   Show socket Table
+ (c)   Show Bridge Info
+ (d)   Show mcforward Info
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|System]: 
+time:  0 d  0:11:28 , Buf[1].count= 404
+
+
+
+========== System ===========
+ (0)   Write Config to Flash
+ (1)   Show gConfig
+ (2)   Show gSetting
+ (3)   Show Routing Table
+ (4)   Show ARP Table
+ (5)   Show DNS Table
+ (7)   Write Flash Test
+ (a)   Show pcb Table
+ (b)   Show socket Table
+ (c)   Show Bridge Info
+ (d)   Show mcforward Info
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|System]: ** 08 WAN Status Changed Event:08 01 ff
+[period_task(449)]:WAN port doesn't have phy link.
+
+
+===== gConfig Information(Begin) =====
+
+=== System Config
+Version       = 4.00.07
+Model         = F9K1002 v4
+Host_Name     = 
+Primary_DNS   = 
+Domain_Name   = Belkin
+Default_Route = 0.0.0.0
+
+=== Bridge Config
+BridgingEnabled = 1
+STPEnabled      = 0
+Bridge_Ip       = 192.168.2.1
+Bridge_Mask     = 255.255.255.0
+
+=== Interface Config
+
+[Interface 0]
+Link_Type      = 4
+VNet           = 0
+Framing        = 
+Driver         = LOOPBACK
+IP_Addr        = 127.0.0.1
+Subnet_Mask    = 255.255.255.255
+Init_Str       = IRQ=0 PORT=0
+Line_Speed     = 100000000
+Description    = LOCAL_LOOPBACK
+Operation_Mode = 0
+
+[Interface 1]
+Link_Type      = 1
+VNet           = 1
+Framing        = 
+Driver         = GEN_MAC_0
+IP_Addr        = 192.168.2.1
+Subnet_Mask    = 255.255.255.0
+Init_Str       = UNIT=0
+Line_Speed     = 100000000
+Description    = LAN
+Operation_Mode = 1
+
+[Interface 2]
+Link_Type      = 1
+VNet           = 1
+Framing        = 
+Driver         = HWLAN
+IP_Addr        = 192.168.2.1
+Subnet_Mask    = 255.255.255.0
+Init_Str       = 
+Line_Speed     = 54000000
+Description    = WLAN
+Operation_Mode = 1
+
+[Interface 3]
+Link_Type      = 1
+VNet           = 0
+Framing        = 
+Driver         = GEN_MAC_0
+IP_Addr        = 0.0.0.0
+Subnet_Mask    = 0.0.0.0
+Init_Str       = UNIT=0
+Line_Speed     = 100000000
+Description    = WAN
+Operation_Mode = 0
+
+=== DHCP Client Config
+dhcp_clt_ifno   = 3
+dhcp_clt_enable = 1
+dhcp_clt_status = 0
+
+=== Static Route Config
+SRT_entries   = 0
+
+=== WEP40 Config
+WepKey40[1][1-5] = 0x01 0x01 0x01 0x01 0x01
+WepKey40[2][1-5] = 0x02 0x02 0x02 0x02 0x02
+WepKey40[3][1-5] = 0x03 0x03 0x03 0x03 0x03
+WepKey40[4][1-5] = 0x04 0x04 0x04 0x04 0x04
+
+===== gConfig Information(End) =====
+time:  0 d  0:11:36 , Buf[1].count= 404
+
+
+===== gSetting Information(Begin) =====
+
+=== System Config
+Version       = 4.00.07
+Model         = F9K1002 v4
+Host_Name     = 
+Primary_DNS   = 
+Domain_Name   = Belkin
+Default_Route = 0.0.0.0
+
+=== Bridge Config
+BridgingEnabled = 1
+STPEnabled      = 0
+Bridge_Ip       = 192.168.2.1
+Bridge_Mask     = 255.255.255.0
+
+=== Interface Config
+
+[Interface 0]
+Link_Type      = 4
+VNet           = 0
+Framing        = 
+Driver         = LOOPBACK
+IP_Addr        = 127.0.0.1
+Subnet_Mask    = 255.255.255.255
+Init_Str       = IRQ=0 PORT=0
+Line_Speed     = 100000000
+Description    = LOCAL_LOOPBACK
+Operation_Mode = 0
+
+[Interface 1]
+Link_Type      = 1
+VNet           = 1
+Framing        = 
+Driver         = GEN_MAC_0
+IP_Addr        = 192.168.2.1
+Subnet_Mask    = 255.255.255.0
+Init_Str       = UNIT=0
+Line_Speed     = 100000000
+Description    = LAN
+Operation_Mode = 1
+
+[Interface 2]
+Link_Type      = 1
+VNet           = 1
+Framing        = 
+Driver         = HWLAN
+IP_Addr        = 192.168.2.1
+Subnet_Mask    = 255.255.255.0
+Init_Str       = 
+Line_Speed     = 54000000
+Description    = WLAN
+Operation_Mode = 1
+
+[Interface 3]
+Link_Type      = 1
+VNet           = 0
+Framing        = 
+Driver         = GEN_MAC_0
+IP_Addr        = 0.0.0.0
+Subnet_Mask    = 0.0.0.0
+Init_Str       = UNIT=0
+Line_Speed     = 100000000
+Description    = WAN
+Operation_Mode = 0
+
+=== DHCP Client Config
+dhcp_clt_ifno   = 3
+dhcp_clt_enable = 1
+dhcp_clt_status = 0
+
+=== Static Route Config
+SRT_entries   = 0
+
+=== WEP40 Config
+Key40[1][1-5] = 0x01 0x01 0x01 0x01 0x01
+Key40[2][1-5] = 0x02 0x02 0x02 0x02 0x02
+Key40[3][1-5] = 0x03 0x03 0x03 0x03 0x03
+Key40[4][1-5] = 0x04 0x04 0x04 0x04 0x04
+
+===== gSetting Information(End) =====
+
+
+
+========== System ===========
+ (0)   Write Config to Flash
+ (1)   Show gConfig
+ (2)   Show gSetting
+ (3)   Show Routing Table
+ (4)   Show ARP Table
+ (5)   Show DNS Table
+ (7)   Write Flash Test
+ (a)   Show pcb Table
+ (b)   Show socket Table
+ (c)   Show Bridge Info
+ (d)   Show mcforward Info
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|System]: 
+Routing table
+Codes: C - connected, S - static, R - RIP, B - BGP
+       O - OSPF, IA - OSPF inter area, IT - OSPF intra area
+       E - OSPF external, * - default
+
+C        192.168.2.0/   255.255.255.0 is directly connected, 192.168.2.1, IF1
+C          127.0.0.1/ 255.255.255.255 is directly connected, 127.0.0.1, IF0
+time:  0 d  0:11:44 , Buf[1].count= 404
+[dhcp_clt] WAN could not find DHCP daemon to get information
+
+ARP table
+
+IP Address 	MAC Address      
+=================================
+---------------------------------
+=================================
+
+time:  0 d  0:11:52 , Buf[1].count= 404
+
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+
+========= Wireless ==========
+ (2)   Enable/Disable Wireless Config
+ (7)   Current channel
+ (r)   Reset for COR=0x80
+ (c)   wl cmd line 
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|Wireless]: 
+
+wireless cmd: wl -h
+ wl -h 
+Usage: NULL [-a|i <adapter>] [-h] [-d|u|x] <command> [arguments]
+
+  -h        this message and command descriptions
+  -h [cmd]  command description for cmd
+  -a, -i    adapter name or number
+  -d        output format signed integer
+  -u        output format unsigned integer
+  -x        output format hexdecimal
+
+addwep	 
+
+auth	 
+
+channel	 
+
+chanspec
+	 
+
+closed	 
+
+country	 
+
+down	 
+
+frameburst
+	 
+
+gmode	 
+
+gmode_protection_override
+	 
+
+mac	 
+
+macmode	 
+
+primary_key
+	 
+
+radio	 
+
+set_pmk	 
+
+ssid	 
+
+up	 
+
+wme	 
+
+wpa_auth
+	 
+
+wsec	 
+
+wsec_restrict
+	 
+
+plcphdr	 
+
+dtim	 
+
+bi	 
+
+wme_apsd
+	 
+
+wme_ac	 
+
+antdiv	 
+
+txant	 
+
+deauthenticate
+	 
+
+interference
+	 
+
+phy_antsel
+	 
+
+txpwr1	 
+
+** 08 WAN Status Changed Event:08 01 ff
+[period_task(449)]:WAN port doesn't have phy link.
+time:  0 d  0:12: 2 , Buf[1].count= 402
+time:  0 d  0:12:10 , Buf[1].count= 404
+
+
+
+========= Wireless ==========
+ (2)   Enable/Disable Wireless Config
+ (7)   Current channel
+ (r)   Reset for COR=0x80
+ (c)   wl cmd line 
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|Wireless]: 
+
+wireless cmd: wl [dhcp_clt] WAN could not find DHCP daemon to get information
+; whoami
+ wl ; whoami 
+set: error parsing value "whoami" as an integer for set of ";"
+cmd [;] error -1
+var	unrecognized name, type -h for help
+
+time:  0 d  0:12:20 , Buf[1].count= 404
+
+
+
+========= Wireless ==========
+ (2)   Enable/Disable Wireless Config
+ (7)   Current channel
+ (r)   Reset for COR=0x80
+ (c)   wl cmd line 
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug|Wireless]: time:  0 d  0:12:28 , Buf[1].count= 404
+
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: ** 08 WAN Status Changed Event:08 01 ff
+[period_task(449)]:WAN port doesn't have phy link.
+
+Firmware upgrade from: 192.168.2.100
+RUNTASK id=28 TFTPget...
+time:  0 d  0:12:36 , Buf[1].count= 404
+
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+SFLASH writing...
+Erased offset=0x00050000, blocksize = 0x00010000...OK
+Program offset=0x00050000, write length=65536...OK
+Erased offset=0x00060000, blocksize = 0x00010000...OK
+Program offset=0x00060000, write length=65536...OK
+Erased offset=0x00070000, blocksize = 0x00010000...OK
+Program offset=0x00070000, write length=65536...OK
+Erased offset=0x00080000, blocksize = 0x00010000...OK
+Program offset=0x00080000, write length=65536...OK
+Erased offset=0x00090000, blocksize = 0x00010000...OK
+Program offset=0x00090000, write length=65536...OK
+Erased offset=0x000A0000, blocksize = 0x00010000...OK
+Program offset=0x000A0000, write length=65536...OK
+Erased offset=0x000B0000, blocksize = 0x00010000...OK
+Program offset=0x000B0000, write length=65536...OK
+Erased offset=0x000C0000, blocksize = 0x00010000...OK
+Program offset=0x000C0000, write length=39248...OK
+total 498000 bytes writtenWrite firmware complete!!!
+time:  0 d  0:12:44 , Buf[1].count= 404
+[dhcp_clt] WAN could not find DHCP daemon to get information
+
+
+Console Debug Terminated...
+time:  0 d  0:12:52 , Buf[1].count= 404
+Running Console Debug... !!!
+
+
+
+======= Console Debug =======
+ (1)   Alert Mail Testing
+ (2)   Web Upgrage
+ (3)   Write Web
+ (4)   Firmware Upgrage
+ (5)   Write Firmware
+ (6)   Warm Reboot
+ (8)   Show B0,B1 Mem pool
+ (a)   <MENU> gConfig
+ (b)   <MENU> gSetting
+ (c)   <MENU> DHCP Client
+ (d)   <MENU> Dial
+ (e)   <MENU> Ethernet
+ (f)   <MENU> Firewall
+ (g)   <MENU> GPIO
+ (p)   <MENU> PPPoE
+ (s)   <MENU> System
+ (w)   <MENU> Wireless
+ (x)   Exit
+ (?)   Help
+=============================
+[Debug]: 
+
+SFLASH writing...
+Erased offset=0x00050000, blocksize = 0x00010000...OK
+Program offset=0x00050000, write length=65536...OK
+Erased offset=0x00060000, blocksize = 0x00010000...OK
+Program offset=0x00060000, write length=65536...OK
+Erased offset=0x00070000, blocksize = 0x00010000...OK
+Program offset=0x00070000, write length=65536...OK
+Erased offset=0x00080000, blocksize = 0x00010000...OK
+Program offset=0x00080000, write length=65536...OK
+Erased offset=0x00090000, blocksize = 0x00010000...OK
+Program offset=0x00090000, write length=65536...OK
+Erased offset=0x000A0000, blocksize = 0x00010000...OK
+Program offset=0x000A0000, write length=65536...OK
+Erased offset=0x000B0000, blocksize = 0x00010000...OK
+Program offset=0x000B0000, write length=65536...OK
+Erased offset=0x000C0000, blocksize = 0x00010000...OK
+Program offset=0x000C0000, write length=39248...OK
+total 498000 bytes writtenWrite firmware complete!!!
+time:  0 d  0:13: 0 , Buf[1].count= 404
+
+Reset ...
+
+Warm_Reboot(), rebooting ...
+** 01 Schedule Reboot Event: 01 02 00 2d
+Please stand by while rebooting the system...ÊDecompressing...done
+Init Arena
+Init Devs.
+Boot partition size = 131072(0x20000)
+Found an ST compatible serial flash with 32 64KB blocks; total size 2MB
+et0: Broadcom BCM47XX 10/100/1000 Mbps Ethernet Controller 5.100.138.4
+CPU type 0x19749: 300MHz
+Tot mem: 8192 KBytes
+
+CFE mem:    0x80700000 - 0x807D9340 (889664)
+Data:       0x8072F0B0 - 0x80732300 (12880)
+BSS:        0x80732300 - 0x80773340 (266304)
+Heap:       0x80773340 - 0x807D7340 (409600)
+Stack:      0x807D7340 - 0x807D9340 (8192)
+Text:       0x80700000 - 0x8072F0AC (192684)
+
+
+Copying boot params.....DONE
+
+Arcadyan bootloader version 0.06 boot_version 0.06
+Press space bar to cancel startup...
+Device eth0:  hwaddr 08-86-3B-B7-39-BB, ipaddr 192.168.2.1, mask 255.255.255.0
+        gateway not set, nameserver not set
+Loader:raw Filesys:raw Dev:flash0.os File: Options:(null)
+Loading:  failed : 9 !! Entry at 0x00000000
+CFE> ?
+Invalid command: "?"
+Available commands: show, nvram, reboot, flash, go, boot, load, save, param, ifconfig, help
+
+*** command status = -1
+CFE> reboot
+Decompressing...done
+Init Arena
+Init Devs.
+Boot partition size = 131072(0x20000)
+Found an ST compatible serial flash with 32 64KB blocks; total size 2MB
+et0: Broadcom BCM47XX 10/100/1000 Mbps Ethernet Controller 5.100.138.4
+CPU type 0x19749: 300MHz
+Tot mem: 8192 KBytes
+
+CFE mem:    0x80700000 - 0x807D9340 (889664)
+Data:       0x8072F0B0 - 0x80732300 (12880)
+BSS:        0x80732300 - 0x80773340 (266304)
+Heap:       0x80773340 - 0x807D7340 (409600)
+Stack:      0x807D7340 - 0x807D9340 (8192)
+Text:       0x80700000 - 0x8072F0AC (192684)
+
+
+Copying boot params.....DONE
+
+Arcadyan bootloader version 0.06 boot_version 0.06
+Press space bar to cancel startup...
+Device eth0:  hwaddr 08-86-3B-B7-39-BB, ipaddr 192.168.2.1, mask 255.255.255.0
+        gateway not set, nameserver not set
+Loader:raw Filesys:raw Dev:flash0.os File: Options:(null)
+Loading:  failed : 9 !! Entry at 0x00000000
+CFE> ifo config
+Device eth0:  hwaddr 08-86-3B-B7-39-BB, ipaddr 192.168.2.1, mask 255.255.255.0
+        gateway not set, nameserver not set
+*** command status = 0
+CFE> ifconfig 
+Device eth0:  hwaddr 08-86-3B-B7-39-BB, ipaddr 192.168.2.1, mask 255.255.255.0
+        gateway not set, nameserver not set
+*** command status = 0
+CFE> ping
+Invalid command: "ping"
+Available commands: show, nvram, reboot, flash, go, boot, load, save, param, ifconfig, help
+
+*** command status = -1
+CFE> help
+Available commands:
+
+show clocks         Show current values of the clocks.
+nvram               NVRAM utility.
+reboot              Reboot.
+flash               Update a flash memory device
+go                  Verify and boot OS image.
+boot                Load an executable file into memory and execute it
+load                Load an executable file into memory without executing it
+save                Save a region of memory to a remote file via TFTP
+param               Set router parameters.
+ifconfig            Configure the Ethernet interface
+help                Obtain help for CFE commands
+
+For more information about a command, enter 'help command-name'
+*** command status = 0
+CFE> flash
+
+     flash [options] filename [flashdevice]
+     
+     Copies data from a source file name or device to a flash memory device.
+     The source device can be a disk file (FAT filesystem), a remote file
+     (TFTP) or a flash device.  The destination device may be a flash or eeprom.
+     If the destination device is your boot flash (usually flash0), the flash
+     command will restart the firmware after the flash update is complete
+
+     -noerase     Don't erase flash before writing
+     -offset=*    Begin programming at this offset in the flash device
+     -size=*      Size of source device when programming from flash to flash
+     -noheader    Override header verification, flash binary without checking
+     -mem         Use memory as source instead of a device
+
+*** command status = -2
+CFE> [A    laod    oa   oad F9K1002_WW_4.00.07.bin
+*** command status = -6
+CFE> ifconfig
+Device eth0:  hwaddr 08-86-3B-B7-39-BB, ipaddr 192.168.2.1, mask 255.255.255.0
+        gateway not set, nameserver not set
+*** command status = 0
+CFE> [A -h     help ifconfig
+
+  SUMMARY
+
+     Configure the Ethernet interface
+
+  USAGE
+
+     ifconfig device [options..]
+     
+     Activates and configures the specified Ethernet interface and sets its
+     IP address, netmask, and other parameters.
+
+  OPTIONS
+
+     -off         Deactivate the specified interface
+     -addr=*      Specifies the IP address of the interface
+     -mask=*      Specifies the subnet mask for the interface
+     -gw=*        Specifies the gateway address for the interface
+     -dns=*       Specifies the name server address for the interface
+     -domain=*    Specifies the default domain for name service queries
+     -speed=*     Sets the interface speed (auto,10fdx,10hdx,
+                  100fdx,
+                  100hdx,1000fdx,1000hdx)
+     -loopback=*  Sets the loopback mode (off,internal,external)  External
+                  loopback causes the phy to be placed in loopback mode
+     -hwaddr=*    Sets the hardware address (overrides environment)
+
+*** command status = 0
+CFE> help load
+
+  SUMMARY
+
+     Load an executable file into memory without executing it
+
+  USAGE
+
+     load [-options] host:filename|dev:filename
+     
+     This command loads an executable file into memory, but does not
+     execute it.  It can be used for loading data files, overlays or
+     other programs needed before the 'boot' command is used.  By
+     default, 'load' will load a raw binary at virtual address 0x20000000.
+
+  OPTIONS
+
+     -srec        Load the file as ASCII S-records
+     -raw         Load the file as a raw binary
+     -z           Load compessed file
+     -loader=*    Specify CFE loader name
+     -tftp        Load the file using the TFTP protocol
+     -fatfs       Load the file from a FAT file system
+     -rawfs       Load the file from an unformatted file system
+     -fs=*        Specify CFE file system name
+     -max=*       Specify the maximum number of bytes to load (raw only)
+     -addr=*      Specify the load address (hex) (raw only)
+
+*** command status = 0
+CFE> help flash
+
+  SUMMARY
+
+     Update a flash memory device
+
+  USAGE
+
+     flash [options] filename [flashdevice]
+     
+     Copies data from a source file name or device to a flash memory device.
+     The source device can be a disk file (FAT filesystem), a remote file
+     (TFTP) or a flash device.  The destination device may be a flash or eeprom.
+     If the destination device is your boot flash (usually flash0), the flash
+     command will restart the firmware after the flash update is complete
+
+  OPTIONS
+
+     -noerase     Don't erase flash before writing
+     -offset=*    Begin programming at this offset in the flash device
+     -size=*      Size of source device when programming from flash to flash
+     -noheader    Override header verification, flash binary without checking
+     -mem         Use memory as source instead of a device
+
+*** command status = 0
+CFE> load 192.18 678.              flash 192.168.2.100:F9K1002_WW_4.00.07.bin flash0
+Reading 192.168.2.100:F9K1002_WW_4.00.07.bin: Done. 1091595 bytes read
+Invalid header seal.  This is not a CFE flash image.
+*** command status = -1
+CFE> help boot
+
+  SUMMARY
+
+     Load an executable file into memory and execute it
+
+  USAGE
+
+     boot [-options] host:filename|dev:filename
+     
+     This command loads and executes a program from a boot device
+     By default, 'boot' will load a raw binary at virtual 
+     address 0x20000000 and then jump to that address
+
+  OPTIONS
+
+     -srec        Load the file as ASCII S-records
+     -raw         Load the file as a raw binary
+     -z           Load compessed file
+     -loader=*    Specify CFE loader name
+     -tftp        Load the file using the TFTP protocol
+     -fatfs       Load the file from a FAT file system
+     -rawfs       Load the file from an unformatted file system
+     -fs=*        Specify CFE file system name
+     -max=*       Specify the maximum number of bytes to load (raw only)
+     -addr=*      Specify the load address (hex) (raw only)
+     -noclose     Don't close network link before executing program
+
+*** command status = 0
+CFE> boot -tftp F9K1002_WW_4.00.07.bin: [D[D                            192.168.42.   100.2":  :F9K1002_WW_4.00.07.bin
+Loader:raw Filesys:tftp Dev:eth0 File:192.168.100.2:F9K1002_WW_4.00.07.bin Options:(null)
+Loading: Failed.
+Could not load 192.168.100.2:F9K1002_WW_4.00.07.bin: Timeout occured
+*** command status = -21
+CFE> [A  
+CFE> load 192.168       -tftp 192.168.2.100:F9K1002_WW_4.00.07.bin
+Loader:raw Filesys:tftp Dev:eth0 File:192.168.2.100:F9K1002_WW_4.00.07.bin Options:(null)
+Loading:    Decompressing...done
+Init Arena
+Init Devs.
+Boot partition size = 131072(0x20000)
+Found an ST compatible serial flash with 32 64KB blocks; total size 2MB
+et0: Broadcom BCM47XX 10/100/1000 Mbps Ethernet Controller 5.100.138.4
+CPU type 0x19749: 300MHz
+Tot mem: 8192 KBytes
+
+CFE mem:    0x80700000 - 0x807D9340 (889664)
+Data:       0x8072F0B0 - 0x80732300 (12880)
+BSS:        0x80732300 - 0x80773340 (266304)
+Heap:       0x80773340 - 0x807D7340 (409600)
+Stack:      0x807D7340 - 0x807D9340 (8192)
+Text:       0x80700000 - 0x8072F0AC (192684)
+
+
+Copying boot params.....DONE
+
+Arcadyan bootloader version 0.06 boot_version 0.06
+Press space bar to cancel startup...
+Device eth0:  hwaddr 08-86-3B-B7-39-BB, ipaddr 192.168.2.1, mask 255.255.255.0
+        gateway not set, nameserver not set
+Loader:raw Filesys:raw Dev:flash0.os File: Options:(null)
+Loading:  failed : 9 !! Entry at 0x00000000
+CFE> load -z -rftp      tftp 190 2.168.2.100:F9K1002_WW_4.00.07.bin
+Loader:raw Filesys:tftp Dev:eth0 File:192.168.2.100:F9K1002_WW_4.00.07.bin Options:(null)
+Loading: PANIC: out of memory!
+Entry at 0x00000000
+*** command status = 0
+CFE> help
+Available commands:
+
+show clocks         Show current values of the clocks.
+nvram               NVRAM utility.
+reboot              Reboot.
+flash               Update a flash memory device
+go                  Verify and boot OS image.
+boot                Load an executable file into memory and execute it
+load                Load an executable file into memory without executing it
+save                Save a region of memory to a remote file via TFTP
+param               Set router parameters.
+ifconfig            Configure the Ethernet interface
+help                Obtain help for CFE commands
+
+For more information about a command, enter 'help command-name'
+*** command status = 0
+CFE> go
+Loader:raw Filesys:raw Dev:flash0.os File: Options:(null)
+Loading:  failed : 9 !! Entry at 0x00000000
+*** command status = 0
+CFE> show clocks
+Current clocks: 300/150/75/20 Mhz.
+*** command status = 0
+CFE> which       laod tf       boot 192.    -h       help boot
+
+  SUMMARY
+
+     Load an executable file into memory and execute it
+
+  USAGE
+
+     boot [-options] host:filename|dev:filename
+     
+     This command loads and executes a program from a boot device
+     By default, 'boot' will load a raw binary at virtual 
+     address 0x20000000 and then jump to that address
+
+  OPTIONS
+
+     -srec        Load the file as ASCII S-records
+     -raw         Load the file as a raw binary
+     -z           Load compessed file
+     -loader=*    Specify CFE loader name
+     -tftp        Load the file using the TFTP protocol
+     -fatfs       Load the file from a FAT file system
+     -rawfs       Load the file from an unformatted file system
+     -fs=*        Specify CFE file system name
+     -max=*       Specify the maximum number of bytes to load (raw only)
+     -addr=*      Specify the load address (hex) (raw only)
+     -noclose     Don't close network link before executing program
+
+*** command status = 0
+CFE> tftp -l       boot - 192.168.42  1:  2.100:thething.bin
+Loader:raw Filesys:tftp Dev:eth0 File:192.168.2.100:thething.bin Options:(null)
+Loading: Failed.
+Could not load 192.168.2.100:thething.bin: Timeout occured
+*** command status = -21
+CFE> boot -t raw -tftp 192.168.2.100:te hething.bin
+Loader:raw Filesys:tftp Dev:eth0 File:192.168.2.100:thething.bin Options:(null)
+Loading:    Decompressing...done
+Init Arena
+Init Devs.
+Boot partition size = 131072(0x20000)
+Found an ST compatible serial flash with 32 64KB blocks; total size 2MB
+et0: Broadcom BCM47XX 10/100/1000 Mbps Ethernet Controller 5.100.138.4
+CPU type 0x19749: 300MHz
+Tot mem: 8192 KBytes
+
+CFE mem:    0x80700000 - 0x807D9340 (889664)
+Data:       0x8072F0B0 - 0x80732300 (12880)
+BSS:        0x80732300 - 0x80773340 (266304)
+Heap:       0x80773340 - 0x807D7340 (409600)
+Stack:      0x807D7340 - 0x807D9340 (8192)
+Text:       0x80700000 - 0x8072F0AC (192684)
+
+
+Copying boot params.....DONE
+
+Arcadyan bootloader version 0.06 boot_version 0.06
+Press space bar to cancel startup...
+Device eth0:  hwaddr 08-86-3B-B7-39-BB, ipaddr 192.168.2.1, mask 255.255.255.0
+        gateway not set, nameserver not set
+Loader:raw Filesys:raw Dev:flash0.os File: Options:(null)
+Loading:  failed : 9 !! Entry at 0x00000000
+CFE> 
+CFE> 
+CFE> ^C
+CFE> [A[A    reset
+Invalid command: "reset"
+Available commands: show, nvram, reboot, flash, go, boot, load, save, param, ifconfig, help
+
+*** command status = -1
+CFE> boot -  h       e help boot
+
+  SUMMARY
+
+     Load an executable file into memory and execute it
+
+  USAGE
+
+     boot [-options] host:filename|dev:filename
+     
+     This command loads and executes a program from a boot device
+     By default, 'boot' will load a raw binary at virtual 
+     address 0x20000000 and then jump to that address
+
+  OPTIONS
+
+     -srec        Load the file as ASCII S-records
+     -raw         Load the file as a raw binary
+     -z           Load compessed file
+     -loader=*    Specify CFE loader name
+     -tftp        Load the file using the TFTP protocol
+     -fatfs       Load the file from a FAT file system
+     -rawfs       Load the file from an unformatted file system
+     -fs=*        Specify CFE file system name
+     -max=*       Specify the maximum number of bytes to load (raw only)
+     -addr=*      Specify the load address (hex) (raw only)
+     -noclose     Don't close network link before executing program
+
+*** command status = 0
+CFE> boot -z -tftp 192.168.2.100:part0/bin   .  .bin
+Loader:raw Filesys:tftp Dev:eth0 File:192.168.2.100:part0.bin Options:(null)
+Loading: PANIC: out of memory!
+Entry at 0x00000000
+*** command status = 0
+CFE> flash -h
+Invalid switch: -h
+*** command status = -8
+CFE> help flash
+
+  SUMMARY
+
+     Update a flash memory device
+
+  USAGE
+
+     flash [options] filename [flashdevice]
+     
+     Copies data from a source file name or device to a flash memory device.
+     The source device can be a disk file (FAT filesystem), a remote file
+     (TFTP) or a flash device.  The destination device may be a flash or eeprom.
+     If the destination device is your boot flash (usually flash0), the flash
+     command will restart the firmware after the flash update is complete
+
+  OPTIONS
+
+     -noerase     Don't erase flash before writing
+     -offset=*    Begin programming at this offset in the flash device
+     -size=*      Size of source device when programming from flash to flash
+     -noheader    Override header verification, flash binary without checking
+     -mem         Use memory as source instead of a device
+
+*** command status = 0
+CFE> flash 192.168.42  100.2:paert0    rt0.bin
+flash0.0: Device not found
+*** command status = -6
+CFE> [A[D    flash 192.168.100.2:part0.bin vlash0
+vlash0: Device not found
+*** command status = -6
+CFE> lash 192.168.100.2:part0.bin flash0
+Invalid command: "lash"
+Available commands: show, nvram, reboot, flash, go, boot, load, save, param, ifconfig, help
+
+*** command status = -1
+CFE> flash 192.168.100.2:part0.bin flash0
+Reading 192.168.100.2:part0.bin: Failed.: Timeout occured
+*** command status = -21
+CFE> help flash
+
+  SUMMARY
+
+     Update a flash memory device
+
+  USAGE
+
+     flash [options] filename [flashdevice]
+     
+     Copies data from a source file name or device to a flash memory device.
+     The source device can be a disk file (FAT filesystem), a remote file
+     (TFTP) or a flash device.  The destination device may be a flash or eeprom.
+     If the destination device is your boot flash (usually flash0), the flash
+     command will restart the firmware after the flash update is complete
+
+  OPTIONS
+
+     -noerase     Don't erase flash before writing
+     -offset=*    Begin programming at this offset in the flash device
+     -size=*      Size of source device when programming from flash to flash
+     -noheader    Override header verification, flash binary without checking
+     -mem         Use memory as source instead of a device
+
+*** command status = 0
+CFE>    Decompressing...done
+Init Arena
+Init Devs.
+Boot partition size = 131072(0x20000)
+Found an ST compatible serial flash with 32 64KB blocks; total size 2MB
+et0: Broadcom BCM47XX 10/100/1000 Mbps Ethernet Controller 5.100.138.4
+CPU type 0x19749: 300MHz
+Tot mem: 8192 KBytes
+
+CFE mem:    0x80700000 - 0x807D9340 (889664)
+Data:       0x8072F0B0 - 0x80732300 (12880)
+BSS:        0x80732300 - 0x80773340 (266304)
+Heap:       0x80773340 - 0x807D7340 (409600)
+Stack:      0x807D7340 - 0x807D9340 (8192)
+Text:       0x80700000 - 0x8072F0AC (192684)
+
+
+Copying boot params.....DONE
+
+Arcadyan bootloader version 0.06 boot_version 0.06
+Press space bar to cancel startup...
+Device eth0:  hwaddr 08-86-3B-B7-39-BB, ipaddr 192.168.2.1, mask 255.255.255.0
+        gateway not set, nameserver not set
+Loader:raw Filesys:raw Dev:flash0.os File: Options:(null)
+Loading:  failed : 9 !! Entry at 0x00000000
+CFE> flash 192.168.42  100.2:flash     part0/biom     .bin flash0
+Reading 192.168.100.2:part0.bin: Failed.: Timeout occured
+*** command status = -21
+CFE> flash 192.168.2.100:part0.bin l flash0- 
+Reading 192.168.2.100:part0.bin: Done. 680960 bytes read
+Invalid header seal.  This is not a CFE flash image.
+*** command status = -1
+CFE> [A[A    flash 192.168.100.2:part0.bin flash0 -noheader
+Reading 192.168.100.2:part0.bin: Failed.: Timeout occured
+*** command status = -21
+CFE> flash 192.168.2.100                   flash -noheader 12 02.168      92.168.100.2:part0.bin flash0.os
+Reading 192.168.100.2:part0.bin: Failed.: Timeout occured
+*** command status = -21
+CFE> flash -noheader 192.168.2.100:part90  0.bin flash0.os
+Reading 192.168.2.100:part0.bin: Done. 680960 bytes read
+Programming...done. 680960 bytes written
+*** command status = 0
+CFE> go
+Loader:raw Filesys:raw Dev:flash0.os File: Options:(null)
+Loading: [ZIP 3] [ZIP 1]  done 0 bytes read
+Entry at 0x80002000
+Closing network.
+Starting program at 0x80002000
+
+In c_entry() function ...
+CPU ProcId is: 0x00019749, options: 0x000021cd
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+si_mips_init: sih->ccrev=0x27
+CPU: BCMd144 rev 1 at 300 MHz
+install_exception 
+Set C0 SR to 0x10000000
+Co config = 80240483
+sys_irq_init ...
+Before entering coretest_main
+##### _ftext      = 0x80002000
+##### _fdata      = 0x801FD340
+##### __bss_start = 0x8025571C
+##### end         = 0x806C9C10
+init_memory_after_end:40 0x807A7C20 
+##### TFTP buffer from 0x806D1C10~0x807E7410 length 1136640
+##### Backup Data from 0x807A7C24 to 0x807A7C24~0x80800000 len 361436
+[INIT] System Log Pool startup ...
+[INIT] MTinitialize ..
+[INIT] usrclk
+CPU Clock 300000000 Hz
+mips_counter_frequency:150000000
+r4k_offset: 0x000249f0(150000)
+init_US_counter : time1 = 237647 , time2 = 40237732, diff 40000085
+US_counter = 52
+ cnt1 41086313 cnt2 41087735, diff 1422
+r4k_cur:0x027d7987(-2140333212)
+End of usrclk_init
+mips_int_enable: 5
+mips_int_enable 1: s = 8000
+mips_int_enable 2: s = 8000
+mips_int_enable 3: s = 0
+Runtime code version: 4.00.07
+System startup...
+[INIT] Memory COLOR 0, 730000 bytes ..
+[INIT] Memory COLOR 1, 420000 bytes ..
+[INIT] Memory COLOR 2, 321200 bytes ..
+PCI: no core
+PCI: no core
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+[pci_alloc_bus] alloc memory 803e0c0c
+[pci_do_scan_bus]Scanning bus 00
+Found bus:devfn[vid/did]class header_type 00:00 [14e4/0800] 000501 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x800 devfn= 0x0
+PCI: Calling quirk 8016A110 for 00:00.0
+Found bus:devfn[vid/did]class header_type 00:08 [14e4/4347] 000280 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4347 devfn= 0x8
+PCI: Calling quirk 8016A110 for 00:01.0
+Found bus:devfn[vid/did]class header_type 00:10 [14e4/4715] 000200 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4715 devfn= 0x10
+PCI: Calling quirk 8016A110 for 00:02.0
+Found bus:devfn[vid/did]class header_type 00:20 [14e4/0835] 00ffff 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x835 devfn= 0x20
+PCI: Calling quirk 8016A110 for 00:04.0
+Fixups for bus 00
+PCI: Fixing up bus 0
+Bus scan for 00 returning with max=00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x800 devfn= 0x0
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4347 devfn= 0x8
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4715 devfn= 0x10
+[pci_fixup_device]: vendor= 0x14e4 dev=0x835 devfn= 0x20
+RUNTASK id=1 iNetTask ...
+Found an ST compatible serial flash with 32 64KB blocks; total size 2MB
+Set flash memory layout to PA_VALUE fe8afe981abf1a92fa20fa3c
+PROJ_WPSPIN:61776296, PROJ_PINLen:8, PROJ_BOOT_WPSPIN:2
+PIN:61776296,, accum:1
+Boot Parameters found !!!
+Bootcode version: 0.06
+Serial number: 121202GC401998
+Hardware version: 01
+
+
+sizeof(struct III_Config_t) is 53260, nLen:53260, Magic:0xffffffff
+!![E-CFG-VER] Configuration data version mismatch!!
+!![E-CFG-VER] Adapting factory defaults!!
+!![E-CFG-VER] Reconfiguration required!!
+!!No configuration file present!!
+&&&&&&&&&&&it should Compute new pin:61776296
+default route: 0.0.0.0
+BufferInit:
+BUF_HDR_SZ=160 BUF_ALIGN_SZ=16 BUFFER_OFFSET=384
+BUF_BUFSZ0=608 BUF_BUFSZ1=2272
+NUM_OF_B0=0 NUM_OF_B1=780
+BUF_POOL0_SZ=0 BUF_POOL1_SZ=1896960
+sizeof(BUFFER0)=768,sizeof(BUFFER1)=2432
+*BUF0=0x80606764 *BUF1=0x80437544
+Altgn *BUF0=0x80606780 *BUF1=0x80437560
+End at BUF0:0x80606780, BUF1:0x80606760
+
+buffer0 pointer init OK!
+buffer1 pointer init OK!
+ifno=  0, Link_Type= 4
+time = 08/01/2003, 00:00:00
+Interface 0 ip = 127.0.0.1
+
+ifno=  1, Link_Type= 1
+[pci_set_master]
+PCI: Enabling bus mastering for device 00:02.0
+PCI: Setting latency timer of device 00:02.0 to 64
+[pci_enable_device]
+[pci_set_power_state] dev->device=0x4715 state=0
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+ETC: chip=d144, chiprev=1, coreid=82d, corerev=3, boardflags=710, boardtype=54d, 
+NonCache malloc size=2048
+NonCache malloc size=8192
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=8192
+NonCache malloc size=2048
+NonCache malloc size=2048
+NonCache malloc size=2048
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=2048
+mips_int_enable: 2
+mips_int_enable 1: s = 8000
+mips_int_enable 2: s = 9000
+mips_int_enable 3: s = 0
+: Broadcom BCM47XX 10/100/1000 Mbps Ethernet Controller 5.100.138.4
+MAC Address: 08:86:3b:b7:39:bb
+time = 08/01/2003, 00:00:00
+Interface 1 ip = 192.168.2.1
+
+ifno=  2, Link_Type= 1
+hwlan_init(239): [HWLAN] ifno=2 irno=7 port=0x00000000
+[hwlan_init] if_table[2]::08-c0-a8-02-01-02
+[hwlan_init] if_table[2]::08-86-a8-02-01-02
+[hwlan_init] if_table[2]::08-86-3b-02-01-02
+[hwlan_init] if_table[2]::08-86-3b-b7-01-02
+[hwlan_init] if_table[2]::08-86-3b-b7-39-02
+[hwlan_init] if_table[2]::08-86-3b-b7-39-bb
+[pci_enable_device]
+[pci_set_power_state] dev->device=0x4347 state=0
+[pci_set_master]
+PCI: Enabling bus mastering for device 00:01.0
+PCI: Setting latency timer of device 00:01.0 to 64
+RUNTASK id=2 rapi_tmr_task ...
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+wlc_bmac_attach: bustype=1
+wlc_chipmatch: device=4347
+ maxp2ga1 52 
+ pa2gw0a0 fffffe8a
+ pa2gw0a1 fffffe98
+ pa2gw1a0 1abf
+ pa2gw1a1 1a92
+ pa2gw2a0 fffffa20
+ pa2gw2a1 fffffa3c
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+wlc->pub->psq_pkts_total:285:50:125:32:5
+wlc_country_lookup: ccode 0 SPROM 0:0 
+failed lookup
+wlc_country_lookup: ccode US SPROM 0:0 
+: mapped to US 0
+wlc_channel_mgr_attach:country_abbrev=US
+wlc_set_countrycode: ccode=US
+wlc_set_country_common: country->mimo2g=1, 2g=0
+mips_int_enable: 1
+mips_int_enable 1: s = 9000
+mips_int_enable 2: s = 9800
+mips_int_enable 3: s = 0
+[bustype=1]: Broadcom BCM4347 802.11 Wireless Controller 5.100.138.4
+time = 08/01/2003, 00:00:00
+Interface 2 ip = 192.168.2.1
+
+ifno=  3, Link_Type= 1
+MAC Address: 08:86:3b:b7:39:bc
+time = 08/01/2003, 00:00:00
+iput_IpLinkUp(ifno=3)> ifp->add_default_route:1
+Interface 3 ip = 0.0.0.0
+
+ifno=  4, Link_Type= 0
+ifno=  5, Link_Type= 0
+ifno=  6, Link_Type= 0
+ifno=  7, Link_Type= 0
+RUNTASK id=4 if_task if0...
+RUNTASK id=5 if_task if1...
+RUNTASK id=6 if_task if2...
+RUNTASK id=7 if_task if3...
+RUNTASK id=8 timer_task...
+RUNTASK id=9 conn_mgr...
+RUNTASK id=10 main_8021x...
+RUNTASK id=11 main_lltd...
+RUNTASK id=12 ledsys_timer_callback...
+RUNTASK id=13 period_task...
+RUNTASK id=14 InternetCheckTask...
+RUNTASK id=15 dhcp_daemon...
+RUNTASK id=16 dhcp_clt...on interface 3
+---[ [0] HASH head start 0xBFC50000 ]---
+found signature: 78h 56h 34h 12h
+length checking OK
+[0] find End at 0xBFCF6000 len=680573
+found signature: 78h 56h 34h 12h
+length checking OK
+[1] find End at 0xBFD61400 len=438754
+Image[1] at 0xBFC50000, len = 680573
+Image[2] at 0xBFCF6400, len = 438754
+httpd: listen at 192.168.2.1:80
+RUNTASK httpd...
+RUNTASK id=19 dnsproxy...
+RUNTASK id=20 rip...
+RUNTASK id=21 ripout...
+RUNTASK id=22 dhcpd_mgmt_task...
+UPnP is enabled
+UPNP Device initialize success! slot=23
+
+>>> belkin_wan_cfg task runs successfully, task_id = 24
+RUNTASK id=25 wscinit...
+RUNTASK id=26 WscSendEapPacket...
+RUNTASK id=27 wsc_Send_UPNP_packet...
+Starting Multitask...
+allocate_memory_after_end:50 0x8078A420 
+language buf 8078A420, , >>>>>>>>
+get_language /www/doc/English.cpz, size=105221, >>>>>>>>
+RUNTASK id=28 apAppInit...
+wsc_initialized:1
+GE(pi->pubpi.phy_rev, LCNXN_BASEREV)
+[wl_open] done
+wlc_set_countrycode: ccode=ALL
+wlc_set_country_common: country->mimo2g=21, 2g=15
+wlconf: rev.chipnum=d144
+*********BeaconBuf.len == 0*******
+*********BeaconBuf.len == 0*******
+[HWLAN] Ready
+[dhcp_clt] enable dhcp client in interface WAN[3]
+*********************************************
+****Wi-Fi Simple Config Application***** 
+Version: Build 3.00.1.DTM1.1, Dec 19 2012 13:36:25
+*********************************************
+*********BeaconBuf.len == 0*******
+wsc_initialized:2
+-------UPnP_WSC_Init------
+wlc_set_countrycode: ccode=ALL
+wlc_set_country_common: country->mimo2g=21, 2g=15
+wlconf: rev.chipnum=d144
+Set_CountryCode_Proc: US 
+wlc_set_countrycode: ccode=US
+wlc_set_country_common: country->mimo2g=1, 2g=0
+time:  0 d  0: 0: 8 , Buf[1].count= 404
+time:  0 d  0: 0:16 , Buf[1].count= 404
+time:  0 d  0: 0:24 , Buf[1].count= 404
+time:  0 d  0: 0:32 , Buf[1].count= 404
+
+[1m[20:23:37.607] Disconnected[0m
+
+Script done on 2026-12-29 20:23:37-05:00 [COMMAND_EXIT_CODE="0"]

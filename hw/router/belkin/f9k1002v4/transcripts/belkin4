@@ -1,0 +1,1179 @@
+Script started on 2026-12-29 20:23:42-05:00 [COMMAND="tio -b 115200 /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0" TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="236" LINES="49"]
+[1m[20:23:42.848] tio 3.9[0m
+[1m[20:23:42.848] Press ctrl-t q to quit[0m
+[1m[20:23:42.853] Connected to /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0[0m
+time:  0 d  0: 0:40 , Buf[1].count= 404
+time:  0 d  0: 0:48 , Buf[1].count= 404
+time:  0 d  0: 0:56 , Buf[1].count= 404
+time:  0 d  0: 1: 4 , Buf[1].count= 404
+time:  0 d  0: 1:12 , Buf[1].count= 404
+time:  0 d  0: 1:20 , Buf[1].count= 404
+time:  0 d  0: 1:28 , Buf[1].count= 404
+time:  0 d  0: 1:36 , Buf[1].count= 404
+VGV ifno retrive error, ifno=-100!!
+
+SFLASH writing...
+Erased offset=0x00030000, blocksize = 0x00010000...OK
+Program offset=0x00030000, write length=59473...OK
+total 59473 bytes written
+Verify OK
+time:  0 d  0: 1:44 , Buf[1].count= 404
+##### Restore Data from 0x807A7C24 to 0x801FD340 len 361436
+init_memory_after_end:40 0x807A7C20 
+
+In c_entry() function ...
+CPU ProcId is: 0x00019749, options: 0x000021cd
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+si_mips_init: sih->ccrev=0x27
+CPU: BCMd144 rev 1 at 300 MHz
+install_exception 
+Set C0 SR to 0x10000000
+Co config = 80240483
+sys_irq_init ...
+Before entering coretest_main
+reload_address = 0x806D1C10 
+Reload_Offset = 0x00000022 
+FIRMWARE_RELOAD_FLAG_COUNT = 0x00000022 
+call dhcp_reload_restore(), Reload_Offset = 0x00000D98 ..
+call dhcp_clt_reload_restore()  , Reload_Offset = 0x00004DA0 ..
+call http_reload_restore() , Reload_Offset = 0x00004DA0 ..
+[INIT] System Log Pool startup ...
+[INIT] MTinitialize ..
+[INIT] usrclk
+CPU Clock 300000000 Hz
+mips_counter_frequency:150000000
+r4k_offset: 0x000249f0(150000)
+init_US_counter : time1 = 237647 , time2 = 40237721, diff 40000074
+US_counter = 52
+ cnt1 41086355 cnt2 41087777, diff 1422
+r4k_cur:0x027d7985(-2140333212)
+End of usrclk_init
+mips_int_enable: 5
+mips_int_enable 1: s = 8000
+mips_int_enable 2: s = 8000
+mips_int_enable 3: s = 0
+Runtime code version: 4.00.07
+System startup...
+[INIT] Memory COLOR 0, 730000 bytes ..
+[INIT] Memory COLOR 1, 420000 bytes ..
+[INIT] Memory COLOR 2, 321200 bytes ..
+PCI: no core
+PCI: no core
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+[pci_alloc_bus] alloc memory 803e0c0c
+[pci_do_scan_bus]Scanning bus 00
+Found bus:devfn[vid/did]class header_type 00:00 [14e4/0800] 000501 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x800 devfn= 0x0
+PCI: Calling quirk 8016A110 for 00:00.0
+Found bus:devfn[vid/did]class header_type 00:08 [14e4/4347] 000280 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4347 devfn= 0x8
+PCI: Calling quirk 8016A110 for 00:01.0
+Found bus:devfn[vid/did]class header_type 00:10 [14e4/4715] 000200 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4715 devfn= 0x10
+PCI: Calling quirk 8016A110 for 00:02.0
+Found bus:devfn[vid/did]class header_type 00:20 [14e4/0835] 00ffff 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x835 devfn= 0x20
+PCI: Calling quirk 8016A110 for 00:04.0
+Fixups for bus 00
+PCI: Fixing up bus 0
+Bus scan for 00 returning with max=00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x800 devfn= 0x0
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4347 devfn= 0x8
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4715 devfn= 0x10
+[pci_fixup_device]: vendor= 0x14e4 dev=0x835 devfn= 0x20
+RUNTASK id=1 iNetTask ...
+Found an ST compatible serial flash with 32 64KB blocks; total size 2MB
+Set flash memory layout to PA_VALUE fe8afe981abf1a92fa20fa3c
+PROJ_WPSPIN:61776296, PROJ_PINLen:8, PROJ_BOOT_WPSPIN:2
+PIN:61776296,, accum:1
+Boot Parameters found !!!
+Bootcode version: 0.06
+Serial number: 121202GC401998
+Hardware version: 01
+
+
+sizeof(struct III_Config_t) is 53260, nLen:53260, Magic:0x33343536
+
+my CFGVersionMagic = 33343536, old CFGVersionMagic on flash = 33343536
+my CFGsize = 53280, my CFGDescSize = 17908
+my Version = 4.00.07, Version on flash= 4.00.07
+[CONFIG] flash version:[4.00.07], [4.0.0-7]
+[CONFIG] code version:[4.00.07], [4.0.0-7]
+CFGsize on flash = 53280, CFGDescSize on flash = 17908
+OldCfgHexSize:6185
+Tail1 : END_III_Config_t
+
+Size of Old CFG_DESC is :17906!!!
+useCfgDesc:1
+MyCfgHexSize:6185
+My CFGDescSize:17908
+useCfgDesc:1
+Tail : END_III_Config_t
+
+useCfgDesc:3
+
+Restore Config file from ver:4.00.07!!!
+
+[CONFIG] Configuration in Flash is old version: 4.0.7
+[CONFIG] DS_Tail:[t_F9K1002v4]
+default route: 0.0.0.0
+call restoreLogPool() , Reload_Offset = 0x00004DC4 ..
+BufferInit:
+BUF_HDR_SZ=160 BUF_ALIGN_SZ=16 BUFFER_OFFSET=384
+BUF_BUFSZ0=608 BUF_BUFSZ1=2272
+NUM_OF_B0=0 NUM_OF_B1=780
+BUF_POOL0_SZ=0 BUF_POOL1_SZ=1896960
+sizeof(BUFFER0)=768,sizeof(BUFFER1)=2432
+*BUF0=0x80606764 *BUF1=0x80437544
+Altgn *BUF0=0x80606780 *BUF1=0x80437560
+End at BUF0:0x80606780, BUF1:0x80606760
+
+buffer0 pointer init OK!
+buffer1 pointer init OK!
+ifno=  0, Link_Type= 4
+time = 12/29/2026, 20:24:51
+Interface 0 ip = 127.0.0.1
+
+ifno=  1, Link_Type= 1
+[pci_set_master]
+PCI: Enabling bus mastering for device 00:02.0
+PCI: Setting latency timer of device 00:02.0 to 64
+[pci_enable_device]
+[pci_set_power_state] dev->device=0x4715 state=0
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+ETC: chip=d144, chiprev=1, coreid=82d, corerev=3, boardflags=710, boardtype=54d, 
+NonCache malloc size=2048
+NonCache malloc size=8192
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=8192
+NonCache malloc size=2048
+NonCache malloc size=2048
+NonCache malloc size=2048
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=2048
+mips_int_enable: 2
+mips_int_enable 1: s = 8000
+mips_int_enable 2: s = 9000
+mips_int_enable 3: s = 0
+: Broadcom BCM47XX 10/100/1000 Mbps Ethernet Controller 5.100.138.4
+MAC Address: 08:86:3b:b7:39:bb
+time = 12/29/2026, 20:24:51
+Interface 1 ip = 192.168.2.1
+
+ifno=  2, Link_Type= 1
+hwlan_init(239): [HWLAN] ifno=2 irno=7 port=0x00000000
+[hwlan_init] if_table[2]::08-c0-a8-02-01-02
+[hwlan_init] if_table[2]::08-86-a8-02-01-02
+[hwlan_init] if_table[2]::08-86-3b-02-01-02
+[hwlan_init] if_table[2]::08-86-3b-b7-01-02
+[hwlan_init] if_table[2]::08-86-3b-b7-39-02
+[hwlan_init] if_table[2]::08-86-3b-b7-39-bb
+[pci_enable_device]
+[pci_set_power_state] dev->device=0x4347 state=0
+[pci_set_master]
+PCI: Enabling bus mastering for device 00:01.0
+PCI: Setting latency timer of device 00:01.0 to 64
+RUNTASK id=2 rapi_tmr_task ...
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+wlc_bmac_attach: bustype=1
+wlc_chipmatch: device=4347
+ maxp2ga1 52 
+ pa2gw0a0 fffffe8a
+ pa2gw0a1 fffffe98
+ pa2gw1a0 1abf
+ pa2gw1a1 1a92
+ pa2gw2a0 fffffa20
+ pa2gw2a1 fffffa3c
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+wlc->pub->psq_pkts_total:285:50:125:32:5
+wlc_country_lookup: ccode 0 SPROM 0:0 
+failed lookup
+wlc_country_lookup: ccode US SPROM 0:0 
+: mapped to US 0
+wlc_channel_mgr_attach:country_abbrev=US
+wlc_set_countrycode: ccode=US
+wlc_set_country_common: country->mimo2g=1, 2g=0
+mips_int_enable: 1
+mips_int_enable 1: s = 9000
+mips_int_enable 2: s = 9800
+mips_int_enable 3: s = 0
+[bustype=1]: Broadcom BCM4347 802.11 Wireless Controller 5.100.138.4
+time = 12/29/2026, 20:24:51
+Interface 2 ip = 192.168.2.1
+
+ifno=  3, Link_Type= 1
+MAC Address: 08:86:3b:b7:39:bc
+time = 12/29/2026, 20:24:51
+iput_IpLinkUp(ifno=3)> ifp->add_default_route:1
+Interface 3 ip = 0.0.0.0
+
+ifno=  4, Link_Type= 0
+ifno=  5, Link_Type= 0
+ifno=  6, Link_Type= 0
+ifno=  7, Link_Type= 0
+RUNTASK id=4 if_task if0...
+RUNTASK id=5 if_task if1...
+RUNTASK id=6 if_task if2...
+RUNTASK id=7 if_task if3...
+RUNTASK id=8 timer_task...
+RUNTASK id=9 conn_mgr...
+RUNTASK id=10 main_8021x...
+RUNTASK id=11 main_lltd...
+RUNTASK id=12 ledsys_timer_callback...
+RUNTASK id=13 period_task...
+RUNTASK id=14 InternetCheckTask...
+RUNTASK id=15 dhcp_daemon...
+RUNTASK id=16 dhcp_clt...on interface 3
+---[ [0] HASH head start 0xBFC50000 ]---
+found signature: 78h 56h 34h 12h
+length checking OK
+[0] find End at 0xBFCF6000 len=680573
+found signature: 78h 56h 34h 12h
+length checking OK
+[1] find End at 0xBFD61400 len=438754
+Image[1] at 0xBFC50000, len = 680573
+Image[2] at 0xBFCF6400, len = 438754
+httpd: listen at 192.168.2.1:80
+RUNTASK httpd...
+RUNTASK id=19 dnsproxy...
+RUNTASK id=20 rip...
+RUNTASK id=21 ripout...
+RUNTASK id=22 dhcpd_mgmt_task...
+UPnP is enabled
+UPNP Device initialize success! slot=23
+
+>>> belkin_wan_cfg task runs successfully, task_id = 24
+RUNTASK id=25 wscinit...
+RUNTASK id=26 WscSendEapPacket...
+RUNTASK id=27 wsc_Send_UPNP_packet...
+Starting Multitask...
+allocate_memory_after_end:50 0x8078A420 
+language buf 8078A420, , >>>>>>>>
+get_language /www/doc/English.cpz, size=105221, >>>>>>>>
+RUNTASK id=28 apAppInit...
+wsc_initialized:1
+GE(pi->pubpi.phy_rev, LCNXN_BASEREV)
+[wl_open] done
+wlc_set_countrycode: ccode=ALL
+wlc_set_country_common: country->mimo2g=21, 2g=15
+wlconf: rev.chipnum=d144
+*********BeaconBuf.len == 0*******
+*********BeaconBuf.len == 0*******
+[HWLAN] Ready
+[dhcp_clt] enable dhcp client in interface WAN[3]
+*********************************************
+****Wi-Fi Simple Config Application***** 
+Version: Build 3.00.1.DTM1.1, Dec 19 2012 13:36:25
+*********************************************
+wsc_initialized:2
+-------UPnP_WSC_Init------
+wlc_set_countrycode: ccode=ALL
+wlc_set_country_common: country->mimo2g=21, 2g=15
+wlconf: rev.chipnum=d144
+Set_CountryCode_Proc: US 
+wlc_set_countrycode: ccode=US
+wlc_set_country_common: country->mimo2g=1, 2g=0
+time:  0 d  0: 1:54 , Buf[1].count= 404
+time:  0 d  0: 2: 2 , Buf[1].count= 404
+time:  0 d  0: 2:10 , Buf[1].count= 404
+time:  0 d  0: 2:18 , Buf[1].count= 404
+time:  0 d  0: 2:26 , Buf[1].count= 404
+time:  0 d  0: 2:34 , Buf[1].count= 404
+time:  0 d  0: 2:42 , Buf[1].count= 404
+time:  0 d  0: 2:50 , Buf[1].count= 404
+
+SFLASH writing...
+Erased offset=0x00030000, blocksize = 0x00010000...OK
+Program offset=0x00030000, write length=59473...OK
+total 59473 bytes written
+Verify OK
+VGV ifno retrive error, ifno=-100!!
+time:  0 d  0: 2:58 , Buf[1].count= 404
+##### Restore Data from 0x807A7C24 to 0x801FD340 len 361436
+init_memory_after_end:40 0x807A7C20 
+
+In c_entry() function ...
+CPU ProcId is: 0x00019749, options: 0x000021cd
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+si_mips_init: sih->ccrev=0x27
+CPU: BCMd144 rev 1 at 300 MHz
+install_exception 
+Set C0 SR to 0x10000000
+Co config = 80240483
+sys_irq_init ...
+Before entering coretest_main
+reload_address = 0x806D1C10 
+Reload_Offset = 0x00000022 
+FIRMWARE_RELOAD_FLAG_COUNT = 0x00000022 
+call dhcp_reload_restore(), Reload_Offset = 0x00001734 ..
+call dhcp_clt_reload_restore()  , Reload_Offset = 0x0000573C ..
+call http_reload_restore() , Reload_Offset = 0x0000573C ..
+[INIT] System Log Pool startup ...
+[INIT] MTinitialize ..
+[INIT] usrclk
+CPU Clock 300000000 Hz
+mips_counter_frequency:150000000
+r4k_offset: 0x000249f0(150000)
+init_US_counter : time1 = 237651 , time2 = 40237736, diff 40000085
+US_counter = 52
+ cnt1 41086325 cnt2 41087747, diff 1422
+r4k_cur:0x027d7993(-2140333212)
+End of usrclk_init
+mips_int_enable: 5
+mips_int_enable 1: s = 8000
+mips_int_enable 2: s = 8000
+mips_int_enable 3: s = 0
+Runtime code version: 4.00.07
+System startup...
+[INIT] Memory COLOR 0, 730000 bytes ..
+[INIT] Memory COLOR 1, 420000 bytes ..
+[INIT] Memory COLOR 2, 321200 bytes ..
+PCI: no core
+PCI: no core
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+[pci_alloc_bus] alloc memory 803e0c0c
+[pci_do_scan_bus]Scanning bus 00
+Found bus:devfn[vid/did]class header_type 00:00 [14e4/0800] 000501 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x800 devfn= 0x0
+PCI: Calling quirk 8016A110 for 00:00.0
+Found bus:devfn[vid/did]class header_type 00:08 [14e4/4347] 000280 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4347 devfn= 0x8
+PCI: Calling quirk 8016A110 for 00:01.0
+Found bus:devfn[vid/did]class header_type 00:10 [14e4/4715] 000200 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4715 devfn= 0x10
+PCI: Calling quirk 8016A110 for 00:02.0
+Found bus:devfn[vid/did]class header_type 00:20 [14e4/0835] 00ffff 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x835 devfn= 0x20
+PCI: Calling quirk 8016A110 for 00:04.0
+Fixups for bus 00
+PCI: Fixing up bus 0
+Bus scan for 00 returning with max=00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x800 devfn= 0x0
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4347 devfn= 0x8
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4715 devfn= 0x10
+[pci_fixup_device]: vendor= 0x14e4 dev=0x835 devfn= 0x20
+RUNTASK id=1 iNetTask ...
+Found an ST compatible serial flash with 32 64KB blocks; total size 2MB
+Set flash memory layout to PA_VALUE fe8afe981abf1a92fa20fa3c
+PROJ_WPSPIN:61776296, PROJ_PINLen:8, PROJ_BOOT_WPSPIN:2
+PIN:61776296,, accum:1
+Boot Parameters found !!!
+Bootcode version: 0.06
+Serial number: 121202GC401998
+Hardware version: 01
+
+
+sizeof(struct III_Config_t) is 53260, nLen:53260, Magic:0x33343536
+
+my CFGVersionMagic = 33343536, old CFGVersionMagic on flash = 33343536
+my CFGsize = 53280, my CFGDescSize = 17908
+my Version = 4.00.07, Version on flash= 4.00.07
+[CONFIG] flash version:[4.00.07], [4.0.0-7]
+[CONFIG] code version:[4.00.07], [4.0.0-7]
+CFGsize on flash = 53280, CFGDescSize on flash = 17908
+OldCfgHexSize:6185
+Tail1 : END_III_Config_t
+
+Size of Old CFG_DESC is :17906!!!
+useCfgDesc:1
+MyCfgHexSize:6185
+My CFGDescSize:17908
+useCfgDesc:1
+Tail : END_III_Config_t
+
+useCfgDesc:3
+
+Restore Config file from ver:4.00.07!!!
+
+[CONFIG] Configuration in Flash is old version: 4.0.7
+[CONFIG] DS_Tail:[t_F9K1002v4]
+default route: 0.0.0.0
+call restoreLogPool() , Reload_Offset = 0x00005760 ..
+BufferInit:
+BUF_HDR_SZ=160 BUF_ALIGN_SZ=16 BUFFER_OFFSET=384
+BUF_BUFSZ0=608 BUF_BUFSZ1=2272
+NUM_OF_B0=0 NUM_OF_B1=780
+BUF_POOL0_SZ=0 BUF_POOL1_SZ=1896960
+sizeof(BUFFER0)=768,sizeof(BUFFER1)=2432
+*BUF0=0x80606764 *BUF1=0x80437544
+Altgn *BUF0=0x80606780 *BUF1=0x80437560
+End at BUF0:0x80606780, BUF1:0x80606760
+
+buffer0 pointer init OK!
+buffer1 pointer init OK!
+ifno=  0, Link_Type= 4
+time = 12/29/2026, 20:26:06
+Interface 0 ip = 127.0.0.1
+
+ifno=  1, Link_Type= 1
+[pci_set_master]
+PCI: Enabling bus mastering for device 00:02.0
+PCI: Setting latency timer of device 00:02.0 to 64
+[pci_enable_device]
+[pci_set_power_state] dev->device=0x4715 state=0
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+ETC: chip=d144, chiprev=1, coreid=82d, corerev=3, boardflags=710, boardtype=54d, 
+NonCache malloc size=2048
+NonCache malloc size=8192
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=8192
+NonCache malloc size=2048
+NonCache malloc size=2048
+NonCache malloc size=2048
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=2048
+mips_int_enable: 2
+mips_int_enable 1: s = 8000
+mips_int_enable 2: s = 9000
+mips_int_enable 3: s = 0
+: Broadcom BCM47XX 10/100/1000 Mbps Ethernet Controller 5.100.138.4
+MAC Address: 08:86:3b:b7:39:bb
+time = 12/29/2026, 20:26:06
+Interface 1 ip = 192.168.2.1
+
+ifno=  2, Link_Type= 1
+hwlan_init(239): [HWLAN] ifno=2 irno=7 port=0x00000000
+[hwlan_init] if_table[2]::08-c0-a8-02-01-02
+[hwlan_init] if_table[2]::08-86-a8-02-01-02
+[hwlan_init] if_table[2]::08-86-3b-02-01-02
+[hwlan_init] if_table[2]::08-86-3b-b7-01-02
+[hwlan_init] if_table[2]::08-86-3b-b7-39-02
+[hwlan_init] if_table[2]::08-86-3b-b7-39-bb
+[pci_enable_device]
+[pci_set_power_state] dev->device=0x4347 state=0
+[pci_set_master]
+PCI: Enabling bus mastering for device 00:01.0
+PCI: Setting latency timer of device 00:01.0 to 64
+RUNTASK id=2 rapi_tmr_task ...
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+wlc_bmac_attach: bustype=1
+wlc_chipmatch: device=4347
+ maxp2ga1 52 
+ pa2gw0a0 fffffe8a
+ pa2gw0a1 fffffe98
+ pa2gw1a0 1abf
+ pa2gw1a1 1a92
+ pa2gw2a0 fffffa20
+ pa2gw2a1 fffffa3c
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+wlc->pub->psq_pkts_total:285:50:125:32:5
+wlc_country_lookup: ccode 0 SPROM 0:0 
+failed lookup
+wlc_country_lookup: ccode US SPROM 0:0 
+: mapped to US 0
+wlc_channel_mgr_attach:country_abbrev=US
+wlc_set_countrycode: ccode=US
+wlc_set_country_common: country->mimo2g=1, 2g=0
+mips_int_enable: 1
+mips_int_enable 1: s = 9000
+mips_int_enable 2: s = 9800
+mips_int_enable 3: s = 0
+[bustype=1]: Broadcom BCM4347 802.11 Wireless Controller 5.100.138.4
+time = 12/29/2026, 20:26:06
+Interface 2 ip = 192.168.2.1
+
+ifno=  3, Link_Type= 1
+MAC Address: 08:86:3b:b7:39:bc
+time = 12/29/2026, 20:26:06
+iput_IpLinkUp(ifno=3)> ifp->add_default_route:1
+Interface 3 ip = 0.0.0.0
+
+ifno=  4, Link_Type= 0
+ifno=  5, Link_Type= 0
+ifno=  6, Link_Type= 0
+ifno=  7, Link_Type= 0
+RUNTASK id=4 if_task if0...
+RUNTASK id=5 if_task if1...
+RUNTASK id=6 if_task if2...
+RUNTASK id=7 if_task if3...
+RUNTASK id=8 timer_task...
+RUNTASK id=9 conn_mgr...
+RUNTASK id=10 main_8021x...
+RUNTASK id=11 main_lltd...
+RUNTASK id=12 ledsys_timer_callback...
+RUNTASK id=13 period_task...
+RUNTASK id=14 InternetCheckTask...
+RUNTASK id=15 dhcp_daemon...
+RUNTASK id=16 dhcp_clt...on interface 3
+---[ [0] HASH head start 0xBFC50000 ]---
+found signature: 78h 56h 34h 12h
+length checking OK
+[0] find End at 0xBFCF6000 len=680573
+found signature: 78h 56h 34h 12h
+length checking OK
+[1] find End at 0xBFD61400 len=438754
+Image[1] at 0xBFC50000, len = 680573
+Image[2] at 0xBFCF6400, len = 438754
+httpd: listen at 192.168.2.1:80
+RUNTASK httpd...
+RUNTASK id=19 dnsproxy...
+RUNTASK id=20 rip...
+RUNTASK id=21 ripout...
+RUNTASK id=22 dhcpd_mgmt_task...
+UPnP is enabled
+UPNP Device initialize success! slot=23
+
+>>> belkin_wan_cfg task runs successfully, task_id = 24
+RUNTASK id=25 wscinit...
+RUNTASK id=26 WscSendEapPacket...
+RUNTASK id=27 wsc_Send_UPNP_packet...
+Starting Multitask...
+allocate_memory_after_end:50 0x8078A420 
+language buf 8078A420, , >>>>>>>>
+get_language /www/doc/English.cpz, size=105221, >>>>>>>>
+RUNTASK id=28 apAppInit...
+wsc_initialized:1
+GE(pi->pubpi.phy_rev, LCNXN_BASEREV)
+[wl_open] done
+wlc_set_countrycode: ccode=ALL
+wlc_set_country_common: country->mimo2g=21, 2g=15
+wlconf: rev.chipnum=d144
+*********BeaconBuf.len == 0*******
+*********BeaconBuf.len == 0*******
+[HWLAN] Ready
+[dhcp_clt] enable dhcp client in interface WAN[3]
+*********************************************
+****Wi-Fi Simple Config Application***** 
+Version: Build 3.00.1.DTM1.1, Dec 19 2012 13:36:25
+*********************************************
+wsc_initialized:2
+-------UPnP_WSC_Init------
+wlc_set_countrycode: ccode=ALL
+wlc_set_country_common: country->mimo2g=21, 2g=15
+wlconf: rev.chipnum=d144
+Set_CountryCode_Proc: US 
+wlc_set_countrycode: ccode=US
+wlc_set_country_common: country->mimo2g=1, 2g=0
+time:  0 d  0: 3: 9 , Buf[1].count= 404
+time:  0 d  0: 3:17 , Buf[1].count= 404
+time:  0 d  0: 3:25 , Buf[1].count= 404
+time:  0 d  0: 3:33 , Buf[1].count= 404
+time:  0 d  0: 3:41 , Buf[1].count= 404
+time:  0 d  0: 3:49 , Buf[1].count= 404
+time:  0 d  0: 3:57 , Buf[1].count= 404
+time:  0 d  0: 4: 5 , Buf[1].count= 404
+time:  0 d  0: 4:13 , Buf[1].count= 404
+time:  0 d  0: 4:21 , Buf[1].count= 404
+time:  0 d  0: 4:29 , Buf[1].count= 404
+time:  0 d  0: 4:37 , Buf[1].count= 404
+time:  0 d  0: 4:45 , Buf[1].count= 404
+time:  0 d  0: 4:53 , Buf[1].count= 404
+time:  0 d  0: 5: 1 , Buf[1].count= 402
+time:  0 d  0: 5: 9 , Buf[1].count= 404
+time:  0 d  0: 5:17 , Buf[1].count= 404
+time:  0 d  0: 5:25 , Buf[1].count= 404
+time:  0 d  0: 5:33 , Buf[1].count= 404
+time:  0 d  0: 5:41 , Buf[1].count= 404
+time:  0 d  0: 5:49 , Buf[1].count= 404
+time:  0 d  0: 5:57 , Buf[1].count= 404
+time:  0 d  0: 6: 5 , Buf[1].count= 404
+time:  0 d  0: 6:13 , Buf[1].count= 404
+time:  0 d  0: 6:21 , Buf[1].count= 404
+time:  0 d  0: 6:29 , Buf[1].count= 404
+
+SFLASH writing...
+Erased offset=0x00030000, blocksize = 0x00010000...OK
+Program offset=0x00030000, write length=59473...OK
+total 59473 bytes written
+Verify OK
+time:  0 d  0: 6:37 , Buf[1].count= 404
+##### Restore Data from 0x807A7C24 to 0x801FD340 len 361436
+init_memory_after_end:40 0x807A7C20 
+
+In c_entry() function ...
+CPU ProcId is: 0x00019749, options: 0x000021cd
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+si_mips_init: sih->ccrev=0x27
+CPU: BCMd144 rev 1 at 300 MHz
+install_exception 
+Set C0 SR to 0x10000000
+Co config = 80240483
+sys_irq_init ...
+Before entering coretest_main
+reload_address = 0x806D1C10 
+Reload_Offset = 0x00000022 
+FIRMWARE_RELOAD_FLAG_COUNT = 0x00000022 
+call dhcp_reload_restore(), Reload_Offset = 0x00002694 ..
+call dhcp_clt_reload_restore()  , Reload_Offset = 0x00006696 ..
+call http_reload_restore() , Reload_Offset = 0x00006696 ..
+[INIT] System Log Pool startup ...
+[INIT] MTinitialize ..
+[INIT] usrclk
+CPU Clock 300000000 Hz
+mips_counter_frequency:150000000
+r4k_offset: 0x000249f0(150000)
+init_US_counter : time1 = 237643 , time2 = 40237722, diff 40000079
+US_counter = 52
+ cnt1 41086311 cnt2 41087727, diff 1416
+r4k_cur:0x027d797f(-2140333212)
+End of usrclk_init
+mips_int_enable: 5
+mips_int_enable 1: s = 8000
+mips_int_enable 2: s = 8000
+mips_int_enable 3: s = 0
+Runtime code version: 4.00.07
+System startup...
+[INIT] Memory COLOR 0, 730000 bytes ..
+[INIT] Memory COLOR 1, 420000 bytes ..
+[INIT] Memory COLOR 2, 321200 bytes ..
+PCI: no core
+PCI: no core
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+[pci_alloc_bus] alloc memory 803e0c0c
+[pci_do_scan_bus]Scanning bus 00
+Found bus:devfn[vid/did]class header_type 00:00 [14e4/0800] 000501 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x800 devfn= 0x0
+PCI: Calling quirk 8016A110 for 00:00.0
+Found bus:devfn[vid/did]class header_type 00:08 [14e4/4347] 000280 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4347 devfn= 0x8
+PCI: Calling quirk 8016A110 for 00:01.0
+Found bus:devfn[vid/did]class header_type 00:10 [14e4/4715] 000200 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4715 devfn= 0x10
+PCI: Calling quirk 8016A110 for 00:02.0
+Found bus:devfn[vid/did]class header_type 00:20 [14e4/0835] 00ffff 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x835 devfn= 0x20
+PCI: Calling quirk 8016A110 for 00:04.0
+Fixups for bus 00
+PCI: Fixing up bus 0
+Bus scan for 00 returning with max=00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x800 devfn= 0x0
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4347 devfn= 0x8
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4715 devfn= 0x10
+[pci_fixup_device]: vendor= 0x14e4 dev=0x835 devfn= 0x20
+RUNTASK id=1 iNetTask ...
+Found an ST compatible serial flash with 32 64KB blocks; total size 2MB
+Set flash memory layout to PA_VALUE fe8afe981abf1a92fa20fa3c
+PROJ_WPSPIN:61776296, PROJ_PINLen:8, PROJ_BOOT_WPSPIN:2
+PIN:61776296,, accum:1
+Boot Parameters found !!!
+Bootcode version: 0.06
+Serial number: 121202GC401998
+Hardware version: 01
+
+
+sizeof(struct III_Config_t) is 53260, nLen:53260, Magic:0x33343536
+
+my CFGVersionMagic = 33343536, old CFGVersionMagic on flash = 33343536
+my CFGsize = 53280, my CFGDescSize = 17908
+my Version = 4.00.07, Version on flash= 4.00.07
+[CONFIG] flash version:[4.00.07], [4.0.0-7]
+[CONFIG] code version:[4.00.07], [4.0.0-7]
+CFGsize on flash = 53280, CFGDescSize on flash = 17908
+OldCfgHexSize:6185
+Tail1 : END_III_Config_t
+
+Size of Old CFG_DESC is :17906!!!
+useCfgDesc:1
+MyCfgHexSize:6185
+My CFGDescSize:17908
+useCfgDesc:1
+Tail : END_III_Config_t
+
+useCfgDesc:3
+
+Restore Config file from ver:4.00.07!!!
+
+[CONFIG] Configuration in Flash is old version: 4.0.7
+[CONFIG] DS_Tail:[t_F9K1002v4]
+default route: 0.0.0.0
+call restoreLogPool() , Reload_Offset = 0x000066BA ..
+BufferInit:
+BUF_HDR_SZ=160 BUF_ALIGN_SZ=16 BUFFER_OFFSET=384
+BUF_BUFSZ0=608 BUF_BUFSZ1=2272
+NUM_OF_B0=0 NUM_OF_B1=780
+BUF_POOL0_SZ=0 BUF_POOL1_SZ=1896960
+sizeof(BUFFER0)=768,sizeof(BUFFER1)=2432
+*BUF0=0x80606764 *BUF1=0x80437544
+Altgn *BUF0=0x80606780 *BUF1=0x80437560
+End at BUF0:0x80606780, BUF1:0x80606760
+
+buffer0 pointer init OK!
+buffer1 pointer init OK!
+ifno=  0, Link_Type= 4
+time = 12/29/2026, 20:29:45
+Interface 0 ip = 127.0.0.1
+
+ifno=  1, Link_Type= 1
+[pci_set_master]
+PCI: Enabling bus mastering for device 00:02.0
+PCI: Setting latency timer of device 00:02.0 to 64
+[pci_enable_device]
+[pci_set_power_state] dev->device=0x4715 state=0
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+ETC: chip=d144, chiprev=1, coreid=82d, corerev=3, boardflags=710, boardtype=54d, 
+NonCache malloc size=2048
+NonCache malloc size=8192
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=8192
+NonCache malloc size=2048
+NonCache malloc size=2048
+NonCache malloc size=2048
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=2048
+mips_int_enable: 2
+mips_int_enable 1: s = 8000
+mips_int_enable 2: s = 9000
+mips_int_enable 3: s = 0
+: Broadcom BCM47XX 10/100/1000 Mbps Ethernet Controller 5.100.138.4
+MAC Address: 08:86:3b:b7:39:bb
+time = 12/29/2026, 20:29:45
+Interface 1 ip = 172.16.20.5
+
+ifno=  2, Link_Type= 1
+hwlan_init(239): [HWLAN] ifno=2 irno=7 port=0x00000000
+[hwlan_init] if_table[2]::08-ac-10-14-05-02
+[hwlan_init] if_table[2]::08-86-10-14-05-02
+[hwlan_init] if_table[2]::08-86-3b-14-05-02
+[hwlan_init] if_table[2]::08-86-3b-b7-05-02
+[hwlan_init] if_table[2]::08-86-3b-b7-39-02
+[hwlan_init] if_table[2]::08-86-3b-b7-39-bb
+[pci_enable_device]
+[pci_set_power_state] dev->device=0x4347 state=0
+[pci_set_master]
+PCI: Enabling bus mastering for device 00:01.0
+PCI: Setting latency timer of device 00:01.0 to 64
+RUNTASK id=2 rapi_tmr_task ...
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+wlc_bmac_attach: bustype=1
+wlc_chipmatch: device=4347
+ maxp2ga1 52 
+ pa2gw0a0 fffffe8a
+ pa2gw0a1 fffffe98
+ pa2gw1a0 1abf
+ pa2gw1a1 1a92
+ pa2gw2a0 fffffa20
+ pa2gw2a1 fffffa3c
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+wlc->pub->psq_pkts_total:285:50:125:32:5
+wlc_country_lookup: ccode 0 SPROM 0:0 
+failed lookup
+wlc_country_lookup: ccode US SPROM 0:0 
+: mapped to US 0
+wlc_channel_mgr_attach:country_abbrev=US
+wlc_set_countrycode: ccode=US
+wlc_set_country_common: country->mimo2g=1, 2g=0
+mips_int_enable: 1
+mips_int_enable 1: s = 9000
+mips_int_enable 2: s = 9800
+mips_int_enable 3: s = 0
+[bustype=1]: Broadcom BCM4347 802.11 Wireless Controller 5.100.138.4
+time = 12/29/2026, 20:29:45
+Interface 2 ip = 172.16.20.5
+
+ifno=  3, Link_Type= 0
+ifno=  4, Link_Type= 0
+ifno=  5, Link_Type= 0
+ifno=  6, Link_Type= 0
+ifno=  7, Link_Type= 0
+RUNTASK id=4 if_task if0...
+RUNTASK id=5 if_task if1...
+RUNTASK id=6 if_task if2...
+RUNTASK id=7 timer_task...
+RUNTASK id=8 conn_mgr...
+RUNTASK id=9 main_8021x...
+RUNTASK id=10 main_lltd...
+RUNTASK id=11 ledsys_timer_callback...
+RUNTASK id=12 period_task...
+RUNTASK id=13 InternetCheckTask...
+---[ [0] HASH head start 0xBFC50000 ]---
+found signature: 78h 56h 34h 12h
+length checking OK
+[0] find End at 0xBFCF6000 len=680573
+found signature: 78h 56h 34h 12h
+length checking OK
+[1] find End at 0xBFD61400 len=438754
+Image[1] at 0xBFC50000, len = 680573
+Image[2] at 0xBFCF6400, len = 438754
+httpd: listen at 172.16.20.5:80
+RUNTASK httpd...
+RUNTASK id=16 dnsproxy...
+RUNTASK id=17 rip...
+RUNTASK id=18 ripout...
+UPnP is enabled
+UPNP Device initialize success! slot=19
+
+>>> belkin_wan_cfg task runs successfully, task_id = 20
+RUNTASK id=21 wscinit...
+RUNTASK id=22 WscSendEapPacket...
+RUNTASK id=23 wsc_Send_UPNP_packet...
+Starting Multitask...
+allocate_memory_after_end:50 0x8078A420 
+language buf 8078A420, , >>>>>>>>
+get_language /www/doc/English.cpz, size=105221, >>>>>>>>
+RUNTASK id=24 apAppInit...
+wsc_initialized:1
+GE(pi->pubpi.phy_rev, LCNXN_BASEREV)
+[wl_open] done
+wlc_set_countrycode: ccode=ALL
+wlc_set_country_common: country->mimo2g=21, 2g=15
+wlconf: rev.chipnum=d144
+*********BeaconBuf.len == 0*******
+*********BeaconBuf.len == 0*******
+[HWLAN] Ready
+*********************************************
+****Wi-Fi Simple Config Application***** 
+Version: Build 3.00.1.DTM1.1, Dec 19 2012 13:36:25
+*********************************************
+wsc_initialized:2
+-------UPnP_WSC_Init------
+wlc_set_countrycode: ccode=ALL
+wlc_set_country_common: country->mimo2g=21, 2g=15
+wlconf: rev.chipnum=d144
+Set_CountryCode_Proc: US 
+wlc_set_countrycode: ccode=US
+wlc_set_country_common: country->mimo2g=1, 2g=0
+time:  0 d  0: 6:48 , Buf[1].count= 404
+time:  0 d  0: 6:56 , Buf[1].count= 404
+time:  0 d  0: 7: 4 , Buf[1].count= 404
+time:  0 d  0: 7:12 , Buf[1].count= 404
+time:  0 d  0: 7:20 , Buf[1].count= 404
+time:  0 d  0: 7:28 , Buf[1].count= 404
+time:  0 d  0: 7:36 , Buf[1].count= 404
+time:  0 d  0: 7:44 , Buf[1].count= 404
+time:  0 d  0: 7:52 , Buf[1].count= 404
+time:  0 d  0: 8: 0 , Buf[1].count= 404
+time:  0 d  0: 8: 8 , Buf[1].count= 404
+time:  0 d  0: 8:16 , Buf[1].count= 404
+time:  0 d  0: 8:24 , Buf[1].count= 404
+VGV ifno retrive error, ifno=-100!!
+
+SFLASH writing...
+Erased offset=0x00030000, blocksize = 0x00010000...OK
+Program offset=0x00030000, write length=59473...OK
+total 59473 bytes written
+Verify OK
+time:  0 d  0: 8:32 , Buf[1].count= 404
+time:  0 d  0: 8:40 , Buf[1].count= 402
+time:  0 d  0: 8:48 , Buf[1].count= 404
+time:  0 d  0: 8:56 , Buf[1].count= 404
+time:  0 d  0: 9: 4 , Buf[1].count= 404
+time:  0 d  0: 9:12 , Buf[1].count= 404
+
+SFLASH writing...
+Erased offset=0x00030000, blocksize = 0x00010000...OK
+Program offset=0x00030000, write length=59473...OK
+total 59473 bytes written
+Verify OK
+time:  0 d  0: 9:20 , Buf[1].count= 404
+##### Restore Data from 0x807A7C24 to 0x801FD340 len 361436
+init_memory_after_end:40 0x807A7C20 
+
+In c_entry() function ...
+CPU ProcId is: 0x00019749, options: 0x000021cd
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+si_mips_init: sih->ccrev=0x27
+CPU: BCMd144 rev 1 at 300 MHz
+install_exception 
+Set C0 SR to 0x10000000
+Co config = 80240483
+sys_irq_init ...
+Before entering coretest_main
+reload_address = 0x806D1C10 
+Reload_Offset = 0x00000022 
+FIRMWARE_RELOAD_FLAG_COUNT = 0x00000022 
+call dhcp_reload_restore(), Reload_Offset = 0x00002694 ..
+call dhcp_clt_reload_restore()  , Reload_Offset = 0x00006696 ..
+call http_reload_restore() , Reload_Offset = 0x00006696 ..
+[INIT] System Log Pool startup ...
+[INIT] MTinitialize ..
+[INIT] usrclk
+CPU Clock 300000000 Hz
+mips_counter_frequency:150000000
+r4k_offset: 0x000249f0(150000)
+init_US_counter : time1 = 237643 , time2 = 40237717, diff 40000074
+US_counter = 52
+ cnt1 41086313 cnt2 41087729, diff 1416
+r4k_cur:0x027d7981(-2140333212)
+End of usrclk_init
+mips_int_enable: 5
+mips_int_enable 1: s = 8000
+mips_int_enable 2: s = 8000
+mips_int_enable 3: s = 0
+Runtime code version: 4.00.07
+System startup...
+[INIT] Memory COLOR 0, 730000 bytes ..
+[INIT] Memory COLOR 1, 420000 bytes ..
+[INIT] Memory COLOR 2, 321200 bytes ..
+PCI: no core
+PCI: no core
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+si_corevendor:socitype=1, 1
+[pci_alloc_bus] alloc memory 803e0c0c
+[pci_do_scan_bus]Scanning bus 00
+Found bus:devfn[vid/did]class header_type 00:00 [14e4/0800] 000501 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x800 devfn= 0x0
+PCI: Calling quirk 8016A110 for 00:00.0
+Found bus:devfn[vid/did]class header_type 00:08 [14e4/4347] 000280 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4347 devfn= 0x8
+PCI: Calling quirk 8016A110 for 00:01.0
+Found bus:devfn[vid/did]class header_type 00:10 [14e4/4715] 000200 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4715 devfn= 0x10
+PCI: Calling quirk 8016A110 for 00:02.0
+Found bus:devfn[vid/did]class header_type 00:20 [14e4/0835] 00ffff 00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x835 devfn= 0x20
+PCI: Calling quirk 8016A110 for 00:04.0
+Fixups for bus 00
+PCI: Fixing up bus 0
+Bus scan for 00 returning with max=00
+[pci_fixup_device]: vendor= 0x14e4 dev=0x800 devfn= 0x0
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4347 devfn= 0x8
+[pci_fixup_device]: vendor= 0x14e4 dev=0x4715 devfn= 0x10
+[pci_fixup_device]: vendor= 0x14e4 dev=0x835 devfn= 0x20
+RUNTASK id=1 iNetTask ...
+Found an ST compatible serial flash with 32 64KB blocks; total size 2MB
+Set flash memory layout to PA_VALUE fe8afe981abf1a92fa20fa3c
+PROJ_WPSPIN:61776296, PROJ_PINLen:8, PROJ_BOOT_WPSPIN:2
+PIN:61776296,, accum:1
+Boot Parameters found !!!
+Bootcode version: 0.06
+Serial number: 121202GC401998
+Hardware version: 01
+
+
+sizeof(struct III_Config_t) is 53260, nLen:53260, Magic:0x33343536
+
+my CFGVersionMagic = 33343536, old CFGVersionMagic on flash = 33343536
+my CFGsize = 53280, my CFGDescSize = 17908
+my Version = 4.00.07, Version on flash= 4.00.07
+[CONFIG] flash version:[4.00.07], [4.0.0-7]
+[CONFIG] code version:[4.00.07], [4.0.0-7]
+CFGsize on flash = 53280, CFGDescSize on flash = 17908
+OldCfgHexSize:6185
+Tail1 : END_III_Config_t
+
+Size of Old CFG_DESC is :17906!!!
+useCfgDesc:1
+MyCfgHexSize:6185
+My CFGDescSize:17908
+useCfgDesc:1
+Tail : END_III_Config_t
+
+useCfgDesc:3
+
+Restore Config file from ver:4.00.07!!!
+
+[CONFIG] Configuration in Flash is old version: 4.0.7
+[CONFIG] DS_Tail:[t_F9K1002v4]
+default route: 0.0.0.0
+call restoreLogPool() , Reload_Offset = 0x000066BA ..
+BufferInit:
+BUF_HDR_SZ=160 BUF_ALIGN_SZ=16 BUFFER_OFFSET=384
+BUF_BUFSZ0=608 BUF_BUFSZ1=2272
+NUM_OF_B0=0 NUM_OF_B1=780
+BUF_POOL0_SZ=0 BUF_POOL1_SZ=1896960
+sizeof(BUFFER0)=768,sizeof(BUFFER1)=2432
+*BUF0=0x80606764 *BUF1=0x80437544
+Altgn *BUF0=0x80606780 *BUF1=0x80437560
+End at BUF0:0x80606780, BUF1:0x80606760
+
+buffer0 pointer init OK!
+buffer1 pointer init OK!
+ifno=  0, Link_Type= 4
+time = 12/29/2026, 20:32:33
+Interface 0 ip = 127.0.0.1
+
+ifno=  1, Link_Type= 1
+[pci_set_master]
+PCI: Enabling bus mastering for device 00:02.0
+PCI: Setting latency timer of device 00:02.0 to 64
+[pci_enable_device]
+[pci_set_power_state] dev->device=0x4715 state=0
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+ETC: chip=d144, chiprev=1, coreid=82d, corerev=3, boardflags=710, boardtype=54d, 
+NonCache malloc size=2048
+NonCache malloc size=8192
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=8192
+NonCache malloc size=2048
+NonCache malloc size=2048
+NonCache malloc size=2048
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=2048
+mips_int_enable: 2
+mips_int_enable 1: s = 8000
+mips_int_enable 2: s = 9000
+mips_int_enable 3: s = 0
+: Broadcom BCM47XX 10/100/1000 Mbps Ethernet Controller 5.100.138.4
+MAC Address: 08:86:3b:b7:39:bb
+time = 12/29/2026, 20:32:33
+Interface 1 ip = 172.16.20.5
+
+ifno=  2, Link_Type= 1
+hwlan_init(239): [HWLAN] ifno=2 irno=7 port=0x00000000
+[hwlan_init] if_table[2]::08-ac-10-14-05-02
+[hwlan_init] if_table[2]::08-86-10-14-05-02
+[hwlan_init] if_table[2]::08-86-3b-14-05-02
+[hwlan_init] if_table[2]::08-86-3b-b7-05-02
+[hwlan_init] if_table[2]::08-86-3b-b7-39-02
+[hwlan_init] if_table[2]::08-86-3b-b7-39-bb
+[pci_enable_device]
+[pci_set_power_state] dev->device=0x4347 state=0
+[pci_set_master]
+PCI: Enabling bus mastering for device 00:01.0
+PCI: Setting latency timer of device 00:01.0 to 64
+RUNTASK id=2 rapi_tmr_task ...
+sii->pub.ccrev=39
+si_pmu_res_init: pmu_res_updown_table_sz=0, pmu_res_updown_table=0
+wlc_bmac_attach: bustype=1
+wlc_chipmatch: device=4347
+ maxp2ga1 52 
+ pa2gw0a0 fffffe8a
+ pa2gw0a1 fffffe98
+ pa2gw1a0 1abf
+ pa2gw1a1 1a92
+ pa2gw2a0 fffffa20
+ pa2gw2a1 fffffa3c
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+[cacheBcm47xxFree] NOT IMPLEMENTED
+NonCache malloc size=1024
+NonCache malloc size=1024
+NonCache malloc size=1024
+wlc->pub->psq_pkts_total:285:50:125:32:5
+wlc_country_lookup: ccode 0 SPROM 0:0 
+failed lookup
+wlc_country_lookup: ccode US SPROM 0:0 
+: mapped to US 0
+wlc_channel_mgr_attach:country_abbrev=US
+wlc_set_countrycode: ccode=US
+wlc_set_country_common: country->mimo2g=1, 2g=0
+mips_int_enable: 1
+mips_int_enable 1: s = 9000
+mips_int_enable 2: s = 9800
+mips_int_enable 3: s = 0
+[bustype=1]: Broadcom BCM4347 802.11 Wireless Controller 5.100.138.4
+time = 12/29/2026, 20:32:33
+Interface 2 ip = 172.16.20.5
+
+ifno=  3, Link_Type= 0
+ifno=  4, Link_Type= 0
+ifno=  5, Link_Type= 0
+ifno=  6, Link_Type= 0
+ifno=  7, Link_Type= 0
+RUNTASK id=4 if_task if0...
+RUNTASK id=5 if_task if1...
+RUNTASK id=6 if_task if2...
+RUNTASK id=7 timer_task...
+RUNTASK id=8 conn_mgr...
+RUNTASK id=9 main_8021x...
+RUNTASK id=10 main_lltd...
+RUNTASK id=11 ledsys_timer_callback...
+RUNTASK id=12 period_task...
+RUNTASK id=13 InternetCheckTask...
+---[ [0] HASH head start 0xBFC50000 ]---
+found signature: 78h 56h 34h 12h
+length checking OK
+[0] find End at 0xBFCF6000 len=680573
+found signature: 78h 56h 34h 12h
+length checking OK
+[1] find End at 0xBFD61400 len=438754
+Image[1] at 0xBFC50000, len = 680573
+Image[2] at 0xBFCF6400, len = 438754
+httpd: listen at 172.16.20.5:80
+RUNTASK httpd...
+RUNTASK id=16 dnsproxy...
+RUNTASK id=17 rip...
+RUNTASK id=18 ripout...
+UPnP is disabled
+
+>>> belkin_wan_cfg task runs successfully, task_id = 19
+RUNTASK id=20 wscinit...
+RUNTASK id=21 WscSendEapPacket...
+RUNTASK id=22 wsc_Send_UPNP_packet...
+Starting Multitask...
+allocate_memory_after_end:50 0x8078A420 
+language buf 8078A420, , >>>>>>>>
+get_language /www/doc/English.cpz, size=105221, >>>>>>>>
+RUNTASK id=23 apAppInit...
+wsc_initialized:1
+GE(pi->pubpi.phy_rev, LCNXN_BASEREV)
+[wl_open] done
+wlc_set_countrycode: ccode=ALL
+wlc_set_country_common: country->mimo2g=21, 2g=15
+wlconf: rev.chipnum=d144
+[HWLAN] Ready
+*********************************************
+****Wi-Fi Simple Config Application***** 
+Version: Build 3.00.1.DTM1.1, Dec 19 2012 13:36:25
+*********************************************
+wsc_initialized:2
+wlc_set_countrycode: ccode=ALL
+wlc_set_country_common: country->mimo2g=21, 2g=15
+wlconf: rev.chipnum=d144
+Set_CountryCode_Proc: US 
+wlc_set_countrycode: ccode=US
+wlc_set_country_common: country->mimo2g=1, 2g=0
+time:  0 d  0: 9:28 , Buf[1].count= 404
+time:  0 d  0: 9:36 , Buf[1].count= 404
+time:  0 d  0: 9:44 , Buf[1].count= 404
+time:  0 d  0: 9:52 , Buf[1].count= 404
+time:  0 d  0:10: 0 , Buf[1].count= 404
+time:  0 d  0:10: 8 , Buf[1].count= 404
+time:  0 d  0:10:16 , Buf[1].count= 404
+time:  0 d  0:10:24 , Buf[1].count= 404
+time:  0 d  0:10:32 , Buf[1].count= 404
+time:  0 d  0:10:40 , Buf[1].count= 404
+time:  0 d  0:10:48 , Buf[1].count= 404
+time:  0 d  0:10:56 , Buf[1].count= 404
+time:  0 d  0:11: 4 , Buf[1].count= 404
+time:  0 d  0:11:12 , Buf[1].count= 404
+time:  0 d  0:11:20 , Buf[1].count= 402
+   
+[1m[20:34:56.760] Disconnected[0m
+[1m[20:34:57.761] Warning: Could not open /dev/serial/by-id/usb-1a86_USB_Serial-if00-port0 (No such file or directory)[0m
+[1m[20:34:57.761] Waiting for tty device..[0m
+
+Script done on 2026-12-29 20:42:11-05:00 [COMMAND_EXIT_CODE="0"]
